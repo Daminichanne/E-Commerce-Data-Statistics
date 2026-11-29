@@ -1,0 +1,171 @@
+{
+  "dataset_summary": {
+    "rows_order_items": 99999,
+    "distinct_orders": 47061,
+    "distinct_order_cities": 3486,
+    "total_sales": 19510881.95,
+    "total_profit": 2116211.23,
+    "avg_order_value": 414.59,
+    "profit_margin_pct": 10.85,
+    "on_time_delivery_rate_pct": 41.9,
+    "late_delivery_rate_pct": 58.1
+  },
+  "top_5_categories": [
+    {
+      "category_name": "Camping & Hiking",
+      "revenue": 2641623.976866,
+      "profit": 265043.658778738,
+      "orders": 7887,
+      "pct_of_total": 13.539234073784348
+    },
+    {
+      "category_name": "Cleats",
+      "revenue": 2634462.08580534,
+      "profit": 305399.260153738,
+      "orders": 12278,
+      "pct_of_total": 13.502526911701326
+    },
+    {
+      "category_name": "Water Sports",
+      "revenue": 2552472.7394195,
+      "profit": 268778.790185333,
+      "orders": 11258,
+      "pct_of_total": 13.082303230361388
+    },
+    {
+      "category_name": "Cardio Equipment",
+      "revenue": 2206350.9297281,
+      "profit": 242191.578942954,
+      "orders": 6894,
+      "pct_of_total": 11.308309565671307
+    },
+    {
+      "category_name": "Women's Apparel",
+      "revenue": 1893300.0,
+      "profit": 213527.729732399,
+      "orders": 10856,
+      "pct_of_total": 9.703815568144435
+    }
+  ],
+  "markets": [
+    {
+      "market": "Europe",
+      "revenue": 6029620.37093646,
+      "profit": 659275.680236142,
+      "orders": 13270,
+      "pct_of_total": 30.903884236779188
+    },
+    {
+      "market": "LATAM",
+      "revenue": 5536716.892660034,
+      "profit": 616002.239631607,
+      "orders": 12476,
+      "pct_of_total": 28.377583890245983
+    },
+    {
+      "market": "Pacific Asia",
+      "revenue": 4303376.159981747,
+      "profit": 451456.880353592,
+      "orders": 12095,
+      "pct_of_total": 22.05628721111947
+    },
+    {
+      "market": "USCA",
+      "revenue": 2530581.201629919,
+      "profit": 268878.219927527,
+      "orders": 6394,
+      "pct_of_total": 12.970101548000876
+    },
+    {
+      "market": "Africa",
+      "revenue": 1110587.323283336,
+      "profit": 120598.209842894,
+      "orders": 2826,
+      "pct_of_total": 5.692143113854482
+    }
+  ],
+  "top_4_order_status_buckets": [
+    {
+      "status_bucket": "Delivered / Complete",
+      "count": 39872,
+      "pct": 39.87239872398724
+    },
+    {
+      "status_bucket": "Pending Payment",
+      "count": 22656,
+      "pct": 22.656226562265623
+    },
+    {
+      "status_bucket": "Pending / Processing",
+      "count": 14683,
+      "pct": 14.683146831468314
+    },
+    {
+      "status_bucket": "Closed",
+      "count": 12600,
+      "pct": 12.600126001260012
+    }
+  ],
+  "top_5_products": [
+    {
+      "product_name": "Diamondback Women's Serene Classic Comfort Bi",
+      "revenue": 2641623.976866,
+      "profit": 265043.658778738,
+      "units": 8806
+    },
+    {
+      "product_name": "Perfect Fitness Perfect Rip Deck",
+      "revenue": 2625762.37608954,
+      "profit": 305172.830159168,
+      "units": 43770
+    },
+    {
+      "product_name": "Pelican Sunstream 100 Kayak",
+      "revenue": 2538473.1398115,
+      "profit": 267708.200168109,
+      "units": 12693
+    },
+    {
+      "product_name": "Nike Men's Free 5.0+ Running Shoe",
+      "revenue": 2190480.9297281,
+      "profit": 240405.218950607,
+      "units": 21907
+    },
+    {
+      "product_name": "Nike Men's Dri-FIT Victory Golf Polo",
+      "revenue": 1893300.0,
+      "profit": 213527.729732399,
+      "units": 37866
+    }
+  ],
+  "shipping_modes": [
+    {
+      "shipping_mode": "Standard Class",
+      "count": 57898,
+      "revenue": 11357429.044322982,
+      "late_rate": 0.39453867145669974,
+      "pct": 57.89857898578986
+    },
+    {
+      "shipping_mode": "Second Class",
+      "count": 20754,
+      "revenue": 4019108.811035145,
+      "late_rate": 0.800134913751566,
+      "pct": 20.75420754207542
+    },
+    {
+      "shipping_mode": "First Class",
+      "count": 16066,
+      "revenue": 3128549.332551573,
+      "late_rate": 1.0,
+      "pct": 16.066160661606617
+    },
+    {
+      "shipping_mode": "Same Day",
+      "count": 5281,
+      "revenue": 1005794.760581795,
+      "late_rate": 0.48930126869911,
+      "pct": 5.281052810528105
+    }
+  ]
+}
